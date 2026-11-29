@@ -43,7 +43,31 @@ and reads the processed Jezero data from the repo (`../data/processed/jezero/`).
 
 ## 2. What rendered
 
-RESULTS_PLACEHOLDER
+`out/marswalk-intelligence-60s.mp4` (24.5 MB) and `out/marswalk-intelligence-60s.ar.srt` (10 cues, UTF-8).
+Rendered with `npx remotion render MarsWalk60 out/marswalk-intelligence-60s.mp4 --codec=h264 --crf=18`
+(settings in `remotion.config.ts`) in 9 min on 4 CPU cores with software WebGL (SwiftShader).
+Checked with `scripts/check_output.sh`:
+
+| Check | Expected (EXPORT_SETTINGS) | Result |
+|---|---|---|
+| Video | H.264 High, 1920 x 1080, 30/1, yuv420p | H.264 High, 1920 x 1080, 30/1, yuv420p, BT.709 limited range |
+| Frames / duration | 1800 / 60.0 s (plus or minus 1 frame) | 1800 frames; container 60.011 s (the extra 11 ms is AAC priming) |
+| Audio | AAC-LC, 48 kHz, stereo, 320 kbps | AAC-LC, 48 kHz, stereo, 317 kbps |
+| Fast-start | enabled | moov before mdat: OK |
+| Loudness | -16 LUFS integrated, true peak -1.0 dBTP | -16.0 LUFS, true peak -3.0 dBTP, LRA 2.2 LU |
+| Voice | -16 LUFS | voice track -16.0 LUFS (sample peak -1.5 dBFS) |
+| Music under voice | about -22 LUFS, peak -14 in S05 | -23 to -27 LUFS under lines 2-5 and 7 (-46 in the honesty scene); about -15.5 LUFS in the S05 gap |
+| Bitrate | 12-16 Mbps target | 2.9 Mbps average video at CRF 18. The frames are smooth and mostly dark, so CRF 18 (the quality setting the package specifies) needs far less than the target. Add `--video-bitrate=14M` only if a platform requires that bitrate |
+
+Every scene was also reviewed in the rendered file (one frame per second): timings, labels,
+counters (stop exactly on 3.09 h / 36.4 % / 322 L), subtitles and the logo morph.
+
+Fixes made during review: the route shader skipped the sRGB conversion and showed dark red
+(red is reserved for NO-GO), now brand orange; the S04 view showed the AOI block's corner like a
+mountain peak, now viewed from due south so the far edge reads as a horizon; overlapping hour /
+sol labels and NOW / window notes in the strip; oversized 3D markers; ghosting in the icon to
+lockup morph (now aligned on the planet); a detached halo ring on the S01 globe; "relief x1.5"
+added to the terrain label; full-range yuvj420p output changed to BT.709 yuv420p.
 
 ## 3. Data provenance checks
 - **Route**: `scripts/export_route.py` runs the repo's `route_service.calculate_route`. The
