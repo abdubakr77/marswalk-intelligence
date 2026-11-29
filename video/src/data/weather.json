@@ -1,0 +1,11 @@
+{
+  "source": "Reference screenshot 1794986503651_image.png (EVA weather window, 48 h view), read per cell from pixel colour. Counts match the app: 24 h GO, 0 h CAUTION, 24 h NO-GO.",
+  "range": "Sol 240 22:00 -> Sol 242 21:00 (48 h, LTST hours)",
+  "startSol": 240,
+  "startHour": 22,
+  "cells": "RRRRRRRRRGGGGGGGGGGGGRRRRRRRRRRRRGGGGGGGGGGGGRRR",
+  "legend": {"G": "GO", "C": "CAUTION", "R": "NO-GO"},
+  "counts": {"GO": 24, "CAUTION": 0, "NO-GO": 24},
+  "window": {"sol": 241, "start": "09:00", "end": "13:00", "hours": 3.1, "slots": 4, "startIndex": 11, "endIndex": 15},
+  "now": {"sol": 240, "time": "22:36", "status": "NO-GO", "reason": "Sun below the daylight limit (elevation -44 deg)"}
+}

@@ -1,0 +1,215 @@
+{
+ "voice": "af_heart",
+ "engine": "Kokoro-82M (q8 ONNX) via kokoro-onnx",
+ "loudness_lufs": -16.01,
+ "lines": [
+  {
+   "id": 1,
+   "start_s": 0.5,
+   "duration_s": 5.733,
+   "speed": 0.8,
+   "words": 11,
+   "wpm": 115.1,
+   "cues": [
+    {
+     "text": "Mars.",
+     "phonemes": "mˈɑːɹz.",
+     "start_s": 0.0,
+     "end_s": 0.838
+    },
+    {
+     "text": "Dust, craters, and a horizon no human has walked yet.",
+     "phonemes": "dˈʌst, kɹˈeɪɾɚz, ænd ɐ hɚɹˈaɪzən nˈoʊ hjˈuːmən hɐz wˈɔːkt jˈɛt.",
+     "start_s": 1.438,
+     "end_s": 5.733
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start_s": 8.0,
+   "duration_s": 5.593,
+   "speed": 0.62,
+   "words": 13,
+   "wpm": 139.5,
+   "cues": [
+    {
+     "text": "How do you plan a human journey",
+     "phonemes": "hˌaʊ dˈuː juː plˈæn ɐ hjˈuːmən dʒˈɜːni",
+     "start_s": 0.0,
+     "end_s": 2.693
+    },
+    {
+     "text": "across a world we barely know?",
+     "phonemes": "əkɹˌɑːs ɐ wˈɜːld wiː bˈɛɹli nˈoʊ?",
+     "start_s": 2.873,
+     "end_s": 5.593
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start_s": 16.0,
+   "duration_s": 8.357,
+   "speed": 1.02,
+   "words": 21,
+   "wpm": 150.8,
+   "cues": [
+    {
+     "text": "MarsWalk Intelligence reads the terrain of Jezero Crater,",
+     "phonemes": "mɑːɹzwˈɔːk ɪntˈɛlɪdʒəns ɹˈiːdz ðə tɚɹˈeɪn ʌv dʒˈɛzəɹoʊ kɹˈeɪɾɚ,",
+     "start_s": 0.0,
+     "end_s": 3.489
+    },
+    {
+     "text": "from orbital imagery down to a twenty-metre grid,",
+     "phonemes": "fɹʌm ˈɔːɹbɪɾəl ˈɪmɪdʒɹi dˌaʊn tʊ ɐ twˈɛntimˈiːɾɚ ɡɹˈɪd,",
+     "start_s": 3.739,
+     "end_s": 6.575
+    },
+    {
+     "text": "and finds a walkable route.",
+     "phonemes": "ænd fˈaɪndz ɐ wˈɔːkəbəl ɹˈaʊt.",
+     "start_s": 6.825,
+     "end_s": 8.357
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start_s": 28.0,
+   "duration_s": 9.185,
+   "speed": 0.77,
+   "words": 21,
+   "wpm": 137.2,
+   "cues": [
+    {
+     "text": "Then it reads the weather hour by hour,",
+     "phonemes": "ðˈɛn ɪt ɹˈiːdz ðə wˈɛðɚɹ ˈaʊɚ baɪ ˈaʊɚ,",
+     "start_s": 0.0,
+     "end_s": 2.823
+    },
+    {
+     "text": "and finds the window where the walk is safe:",
+     "phonemes": "ænd fˈaɪndz ðə wˈɪndoʊ wˌɛɹ ðə wˈɔːk ɪz sˈeɪf:",
+     "start_s": 3.073,
+     "end_s": 5.98
+    },
+    {
+     "text": "GO,",
+     "phonemes": "ɡˈoʊ,",
+     "start_s": 6.28,
+     "end_s": 7.0
+    },
+    {
+     "text": "CAUTION,",
+     "phonemes": "kˈɔːʃən,",
+     "start_s": 7.14,
+     "end_s": 7.983
+    },
+    {
+     "text": "or NO-GO.",
+     "phonemes": "ɔːɹ nˈoʊɡˈoʊ.",
+     "start_s": 8.123,
+     "end_s": 9.185
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start_s": 38.0,
+   "duration_s": 6.761,
+   "speed": 0.96,
+   "words": 19,
+   "wpm": 168.6,
+   "cues": [
+    {
+     "text": "It estimates the walking time,",
+     "phonemes": "ɪɾ ˈɛstᵻmˌeɪts ðə wˈɔːkɪŋ tˈaɪm,",
+     "start_s": 0.0,
+     "end_s": 1.738
+    },
+    {
+     "text": "the suit time,",
+     "phonemes": "ðə sˈuːt tˈaɪm,",
+     "start_s": 1.938,
+     "end_s": 2.832
+    },
+    {
+     "text": "and the oxygen the walk will cost,",
+     "phonemes": "ænd ðɪ ˈɑːksɪdʒən ðə wˈɔːk wɪl kˈɔst,",
+     "start_s": 3.032,
+     "end_s": 4.875
+    },
+    {
+     "text": "before anyone steps outside.",
+     "phonemes": "bᵻfˌɔːɹ ˈɛnɪwˌʌn stˈɛps aʊtsˈaɪd.",
+     "start_s": 5.125,
+     "end_s": 6.761
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start_s": 48.0,
+   "duration_s": 6.55,
+   "speed": 1.04,
+   "words": 17,
+   "wpm": 155.7,
+   "cues": [
+    {
+     "text": "This is an experimental prototype.",
+     "phonemes": "ðɪs ɪz ɐn ɛkspˌɛɹɪmˈɛntəl pɹˈoʊɾoʊtˌaɪp.",
+     "start_s": 0.0,
+     "end_s": 2.069
+    },
+    {
+     "text": "It is not flight-certified,",
+     "phonemes": "ɪɾ ɪz nˌɑːt flˈaɪtsˈɜːɾᵻfˌaɪd,",
+     "start_s": 2.309,
+     "end_s": 3.807
+    },
+    {
+     "text": "and it is not validated against astronaut data.",
+     "phonemes": "ænd ɪɾ ɪz nˌɑːt vˈælᵻdˌeɪɾᵻd ɐɡˈɛnst ˈæstɹənˌɔːt dˈeɪɾə.",
+     "start_s": 3.907,
+     "end_s": 6.55
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start_s": 55.0,
+   "duration_s": 4.647,
+   "speed": 1.15,
+   "words": 11,
+   "wpm": 142.0,
+   "cues": [
+    {
+     "text": "MarsWalk Intelligence.",
+     "phonemes": "mɑːɹzwˈɔːk ɪntˈɛlɪdʒəns.",
+     "start_s": 0.0,
+     "end_s": 1.27
+    },
+    {
+     "text": "Red Horizon Pioneers.",
+     "phonemes": "ɹˈɛd hɚɹˈaɪzən paɪənˈɪɹz.",
+     "start_s": 1.41,
+     "end_s": 2.733
+    },
+    {
+     "text": "Plan the route.",
+     "phonemes": "plˈæn ðə ɹˈaʊt.",
+     "start_s": 2.913,
+     "end_s": 3.694
+    },
+    {
+     "text": "Find the window.",
+     "phonemes": "fˈaɪnd ðə wˈɪndoʊ.",
+     "start_s": 3.794,
+     "end_s": 4.647
+    }
+   ]
+  }
+ ]
+}

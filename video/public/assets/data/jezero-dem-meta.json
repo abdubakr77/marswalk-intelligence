@@ -1,0 +1,12 @@
+{
+ "rows": 500,
+ "cols": 500,
+ "resolution_m": 20.0,
+ "min_x": 4350000.0,
+ "max_x": 4360000.0,
+ "min_y": 1090000.0,
+ "max_y": 1100000.0,
+ "min_elevation_m": -2651.1005859375,
+ "max_elevation_m": -2396.569580078125,
+ "source": "data/processed/jezero/terrain/jezero_aoi_ctx_dem_20m.tif (M20_JezeroCrater_CTXDEM_20m)"
+}

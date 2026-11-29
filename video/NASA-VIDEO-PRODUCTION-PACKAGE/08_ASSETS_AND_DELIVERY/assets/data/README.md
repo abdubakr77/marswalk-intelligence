@@ -1,0 +1,1 @@
+Place processed Jezero data here (DEM, CTX tiles, CRISM products) from Kaggle dataset "marswalk-processed-jezero" (CC0-1.0). The weather file weather_intensity.parquet is not in the public repo and is optional for the video.

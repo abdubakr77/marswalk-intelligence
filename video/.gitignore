@@ -1,0 +1,6 @@
+node_modules/
+.remotion/
+# Keep only the final deliverables from out/
+out/*
+!out/marswalk-intelligence-60s.mp4
+!out/marswalk-intelligence-60s.ar.srt
