@@ -5,6 +5,9 @@ Config.setVideoImageFormat('jpeg');
 Config.setJpegQuality(95);
 Config.setOverwriteOutput(true);
 Config.setPixelFormat('yuv420p');
+// BT.709, limited (TV) range: without it the JPEG frames give a full-range
+// yuvj420p stream, which some players show with the wrong contrast.
+Config.setColorSpace('bt709');
 Config.setCodec('h264');
 Config.setCrf(18);
 Config.setAudioCodec('aac');
